@@ -1,0 +1,7 @@
+# depslib dependency file v1.0
+1757779486 source:c:\users\user\onedrive\documents\c languages project\exo\projectprogrammationdev\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<time.h>
+
